@@ -2,6 +2,11 @@
 
 Este laboratório demonstra um alerta de acesso a uma URL de teste criada
 pelo próprio participante no serviço Thinkst Canarytokens.
+## Resultado do teste
+
+> [!NOTE]
+> **Alerta recebido com sucesso.** Abri o link de teste no celular
+> e confirmei que o aviso do Canarytoken chegou por e-mail.
 
 ## Como reproduzir
 
