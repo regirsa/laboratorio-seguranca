@@ -2,6 +2,7 @@
 
 Este laboratório demonstra um alerta de acesso a uma URL de teste criada
 pelo próprio participante no serviço Thinkst Canarytokens.
+
 ## Resultado do teste
 
 > [!NOTE]
@@ -23,5 +24,16 @@ pelo próprio participante no serviço Thinkst Canarytokens.
 O teste é considerado concluído quando o alerta chega com a descrição esperada.
 Um alerta registra que a URL recebeu uma requisição. Pré-visualizadores de
 links e scanners também podem acessá-la.
+
+## Como investigar um alerta
+
+1. Confira o horário e a descrição do alerta para localizar o token.
+2. Compare o horário com os registros de acesso disponíveis. Uma prévia
+   automática de link também pode explicar o disparo.
+3. No Controle de Produção, confira os eventos de login no Supabase e, se
+   houver auditoria de OP, procure alterações próximas ao mesmo horário.
+
+O alerta é um ponto de partida para a investigação. Os registros do sistema
+ajudam a confirmar o que aconteceu.
 
 [Documentação do Canarytoken HTTP](https://docs.canarytokens.org/guide/http-token)
